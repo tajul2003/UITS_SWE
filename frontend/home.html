@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Go Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Inter', sans-serif; } </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-6 lg:p-8">
+        
+        <!-- === MANUAL NAVBAR === -->
+        <header class="bg-white rounded-xl shadow-md p-4 mb-8">
+            <nav class="flex items-center justify-between">
+                <ul class="flex flex-wrap space-x-4 sm:space-x-6 text-sm sm:text-base">
+                    <li><a href="/home" class="nav-link text-gray-500 hover:text-blue-600 transition-colors">Home</a></li>
+                    <li><a href="/about" class="nav-link text-blue-600 font-semibold border-b-2 border-blue-600 pb-1">About</a></li>
+                    <li><a href="/blog" class="nav-link text-gray-500 hover:text-blue-600 transition-colors">Blogs</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="bg-white p-8 rounded-xl shadow-md">
+                <h2 class="text-3xl font-bold mb-4">Welcome to GoProject!</h2>
+                <p class="text-lg text-gray-600">
+                    This is a multi-feature project built with a Go backend. 
+                    Navigate to the Products page to shop or the Blog page to read and write posts.
+                </p>
+            </section>
+        </main>
+
+        <!-- === MANUAL FOOTER === -->
+        <footer class="text-center mt-12 py-4">
+            <p class="text-gray-500 text-sm">&copy; 2025 GoProject. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+
